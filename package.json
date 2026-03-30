@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "type": "module",
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
